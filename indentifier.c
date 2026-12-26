@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-
+//corrigindo o ignore
 int main() {
     FILE *fp = fopen("/proc/asound/cards", "r");
 
